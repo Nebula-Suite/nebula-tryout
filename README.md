@@ -14,6 +14,17 @@ bin/magento setup:upgrade
 bin/magento cache:clean
 ```
 
+## Turn on the debug bar
+
+The debug bar is off after install, so it never collects data by surprise. Switch it on:
+
+```bash
+bin/magento config:set siteation_debugbar/general/enabled 1
+bin/magento cache:clean
+```
+
+In developer mode the bar then shows on the storefront. In default or production mode it also needs an access key, see the [debug bar readme](https://github.com/Siteation/magento2-debugbar).
+
 ## What it installs
 
 | Package | What it is |
