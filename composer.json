@@ -6,6 +6,7 @@
     "keywords": ["magento2", "nebula", "metapackage", "tryout"],
     "require": {
         "nebula/suite": "^1.1",
+        "nebula/sample": "^1.0",
         "nebula/module-theme-switcher": "^1.5",
         "siteation/magento2-debugbar": "^1.6"
     }
