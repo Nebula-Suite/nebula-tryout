@@ -1,0 +1,12 @@
+{
+    "name": "nebula/tryout",
+    "description": "Try Nebula: the Free suite plus the theme switcher and the debug bar. For trying Nebula, never for a live shop.",
+    "type": "metapackage",
+    "license": ["OSL-3.0", "AFL-3.0"],
+    "keywords": ["magento2", "nebula", "metapackage", "tryout"],
+    "require": {
+        "nebula/suite": "^1.1",
+        "nebula/module-theme-switcher": "^1.5",
+        "siteation/magento2-debugbar": "^1.6"
+    }
+}
